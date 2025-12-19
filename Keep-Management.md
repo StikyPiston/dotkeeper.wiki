@@ -21,7 +21,7 @@ The `keep.json` file is what's called the **Keep Manifest** file. It defines wha
 
 That means that *Dotkeeper* is not just a dotfile manager, it's a flexible, easy-to-use Symlink farm that allows you to pretty much manage anything.
 
-# Structure of a Manifest
+## Structure of a Manifest
 
 The keep manifest file (`keep.json`) is written in **JSON**. This makes the file easy to write, read, and understand, and makes the formatting very flexible.
 
@@ -37,3 +37,7 @@ The following is an example of a `keep.json` file:
 ```
 
 The format for defining symlinks is `{ "source": "<source relative to the keep's root>", "target": "<where it must be symlinked to>" }`
+
+# Going Further
+
+Do you want to use the same keep across *multiple systems*, but want a different config for certain programs on each system. Well, may I interest you in **hSpecs**, or *Hostname-based Specialisations*. See the wiki page for it!
