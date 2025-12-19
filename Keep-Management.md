@@ -21,8 +21,6 @@ The `keep.json` file is what's called the **Keep Manifest** file. It defines wha
 
 That means that *Dotkeeper* is not just a dotfile manager, it's a flexible, easy-to-use Symlink farm that allows you to pretty much manage anything.
 
----
-
 # Structure of a Manifest
 
 The keep manifest file (`keep.json`) is written in **JSON**. This makes the file easy to write, read, and understand, and makes the formatting very flexible.
