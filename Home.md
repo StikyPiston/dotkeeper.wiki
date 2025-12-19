@@ -16,6 +16,15 @@ All we need to do is run **one command** to install *Rancher*!
 ```bash
 brew install stikypiston/formulae/dotkeeper
 ```
+# Basic Commands:
+```shell
+Usage: dotkeeper <command>
+> list            - Lists available keeps
+> status          - Shows active keep
+> deactivate      - Deactivates the current keep
+> activate <keep> - Activates a keep
+> fetch <url>     - Fetches a keep into ~/.dotkeep
+```
 
 # Continuing
 
