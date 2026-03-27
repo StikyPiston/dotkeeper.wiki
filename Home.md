@@ -14,7 +14,7 @@ Installing Dotkeeper is rather easy.
 All we need to do is run **one command** to install *Rancher*!
 
 ```bash
-brew install stikypiston/formulae/dotkeeper
+brew install indium114/formulae/dotkeeper
 ```
 
 # Continuing
