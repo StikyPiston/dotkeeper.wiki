@@ -23,7 +23,7 @@ wares:
 
 > [!note]
 > Replace `Linux` with `Darwin` if you are on macOS,
-> and `x86_64` with `aarch64` if you are on an ARM processor (e.g. Apple Silicon)
+> and `x86_64` with `arm64` if you are on an ARM processor (e.g. Apple Silicon)
 
 # Basic Commands:
 ```shell
