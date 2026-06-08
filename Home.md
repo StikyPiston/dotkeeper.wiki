@@ -11,11 +11,20 @@ Look over on the right for the dropdown to navigate the various sections of the 
 
 Installing Dotkeeper is rather easy.
 
-All we need to do is run **one command** to install *Rancher*!
+The official installation is through [wares](https://github.com/indium114/wares). To install *dotkeeper*, simply add the following to your config (NOTE: Remove the `wares:` and put it under the `wares:` key in your config).
 
-```bash
-brew install stikypiston/formulae/dotkeeper
+```yaml
+wares:
+  dotkeeper:
+    name: dotkeeper
+    repo: indium114/dotkeeper
+    asset: "dotkeeper_Linux_x86_64"
 ```
+
+> [!note]
+> Replace `Linux` with `Darwin` if you are on macOS,
+> and `x86_64` with `aarch64` if you are on an ARM processor (e.g. Apple Silicon)
+
 # Basic Commands:
 ```shell
 Usage: dotkeeper <command>
@@ -23,7 +32,6 @@ Usage: dotkeeper <command>
 > status          - Shows active keep
 > deactivate      - Deactivates the current keep
 > activate <keep> - Activates a keep
-> fetch <url>     - Fetches a keep into ~/.dotkeep
 ```
 
 # Continuing
