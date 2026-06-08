@@ -11,7 +11,13 @@ Look over on the right for the dropdown to navigate the various sections of the 
 
 Installing Dotkeeper is rather easy.
 
-The official installation is through [wares](https://github.com/indium114/wares). To install *dotkeeper*, simply add the following to your config (NOTE: Remove the `wares:` and put it under the `wares:` key in your config).
+The official installation is through [wares](https://github.com/indium114/wares). To install *dotkeeper*, simply run the following command:
+
+```shell
+wares add dotkeeper
+```
+
+Alternatively, you can add the following to your config (NOTE: Remove the `wares:` and put it under the `wares:` key in your config).
 
 ```yaml
 wares:
